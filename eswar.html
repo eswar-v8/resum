@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eswar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="logo">Eswar</div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#resume">Video Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="a.png" alt="Eswar photo" class="profile-pic" />
+    <div class="hero-text">
+      <h1>Hi, I'm Eswar</h1>
+      <p>MCA Student | Web Developer | Tech Enthusiast</p>
+      <a href="#resume" class="btn">Watch My Video Resume</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I’m currently pursuing MCA at Mother Theresha College. I love designing user interfaces and building dynamic websites. My interests include Web Development, AI, and learning new technologies.</p>
+  </section>
+
+  <!-- Video Resume -->
+  <section id="resume" class="resume">
+    <h2>Video Resume</h2>
+    <video controls width="80%">
+      <source src="assets/your-video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Eswar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Toggle mobile menu
+    const burger = document.querySelector(".burger");
+    const navLinks = document.querySelector(".nav-links");
+
+    burger.addEventListener("click", () => {
+      navLinks.classList.toggle("nav-active");
+    });
+  </script>
+</body>
+</html>
